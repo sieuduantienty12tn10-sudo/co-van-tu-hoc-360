@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172554">
+<title>Quản trị | Cố vấn tự học 360</title>
+<style>
+:root{--navy:#172554;--blue:#4169e1;--ink:#202943;--muted:#7b8499;--line:#e8ecf4;--bg:#f5f7fb;--white:#fff;--green:#168765;--amber:#b7791f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input{font:inherit}.layout{display:flex;min-height:100vh}.side{width:248px;flex-shrink:0;background:var(--navy);color:white;padding:22px 15px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:11px;padding:2px 8px 27px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#6e91ff,#8b6de8);display:grid;place-items:center;font-size:22px}.brand b{font-size:13px;letter-spacing:.3px}.brand small{display:block;color:#aebbe0;font-size:9px;letter-spacing:1.4px}.nav-label{font-size:10px;font-weight:800;letter-spacing:1.1px;color:#8fa0c9;padding:9px 12px}.nav{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;color:#cbd5eb;text-align:left;padding:11px 12px;border-radius:10px;margin:3px 0;font-size:13px;cursor:pointer}.nav:hover,.nav.active{background:#293b70;color:white}.nav .ico{width:20px;text-align:center;font-size:16px}.side-foot{margin-top:auto;padding:13px 12px;border-top:1px solid #ffffff1c;color:#aebbe0;font-size:11px}.main{min-width:0;flex:1;padding:25px clamp(16px,3vw,38px);max-width:1600px;margin:0 auto}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:25px}.crumb{font-size:10px;font-weight:800;letter-spacing:1px;color:#8b94a8}.top h1{font-size:23px;margin:4px 0 0}.admin{display:flex;align-items:center;gap:10px;background:white;border:1px solid var(--line);padding:7px 12px;border-radius:12px}.avatar{width:34px;height:34px;border-radius:10px;background:#e8edff;display:grid;place-items:center;color:#3455b8;font-weight:800}.admin small{display:block;color:var(--muted);font-size:11px}.page{display:none}.page.active{display:block}.welcome{background:linear-gradient(115deg,#253d80,#4169c8 65%,#7b78d8);color:white;padding:25px 27px;border-radius:17px;margin-bottom:18px}.welcome .tag{font-size:10px;letter-spacing:1px;color:#dce5ff;font-weight:800}.welcome h2{font-size:25px;margin:7px 0}.welcome p{color:#e1e8ff;margin:0;max-width:620px;font-size:13px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}.stat,.card{background:white;border:1px solid var(--line);border-radius:14px;padding:16px}.stat-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.stat-icon{width:34px;height:34px;border-radius:10px;background:#edf1ff;display:grid;place-items:center;font-size:17px}.stat strong{display:block;font-size:25px;margin:10px 0 2px}.trend{font-size:11px;color:var(--green)}.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.card h3{margin:0 0 14px;font-size:14px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 11px}.section-head h3{margin:0;font-size:16px}.muted{color:var(--muted);font-size:12px}.bar-row{display:grid;grid-template-columns:90px 1fr 34px;align-items:center;gap:10px;margin:14px 0;font-size:12px}.bar{height:8px;background:#edf0f6;border-radius:20px;overflow:hidden}.bar span{display:block;height:100%;background:#6480e5;border-radius:20px}.activity{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid #f0f2f7}.activity:last-child{border:0}.dot{width:9px;height:9px;background:#6c83df;border-radius:50%;margin-top:5px;flex-shrink:0}.activity b{font-size:12px}.activity p{margin:3px 0 0;color:var(--muted);font-size:11px}.btn{border:0;background:var(--blue);color:white;border-radius:9px;padding:10px 13px;font-weight:700;font-size:12px;cursor:pointer}.btn:hover{filter:brightness(1.07)}.btn.secondary{background:#eef2ff;color:#3858b8}.btn.outline{background:white;color:#42516d;border:1px solid var(--line)}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}.search{border:1px solid var(--line);background:white;border-radius:9px;padding:10px 12px;min-width:220px;outline:none}.search:focus{border-color:#8198e7}.table-wrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:13px}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid #eef1f6;font-size:12px}th{background:#fafbfe;color:#7b8499;font-size:10px;letter-spacing:.6px}tr:last-child td{border-bottom:0}.status{display:inline-block;border-radius:20px;padding:4px 8px;font-size:10px;font-weight:750;background:#fff4df;color:#9a6817}.status.live{background:#e7f7f0;color:#147653}.status.draft{background:#edf0f7;color:#667085}.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.feature{background:white;border:1px solid var(--line);border-radius:14px;padding:17px}.feature .symbol{font-size:24px}.feature h3{margin:10px 0 5px;font-size:14px}.feature p{margin:0;color:var(--muted);font-size:12px;min-height:38px}.feature button{margin-top:14px}.notice{padding:12px 14px;background:#fff8e9;border:1px solid #f4e4be;border-radius:10px;color:#7f6127;font-size:12px;margin-bottom:14px}.empty-state{text-align:center;padding:35px 15px;color:var(--muted)}.empty-state b{display:block;color:var(--ink);margin:8px}.mobile-toggle{display:none}
+@media(max-width:900px){.side{width:72px;padding:18px 8px}.brand{justify-content:center;padding:2px 0 25px}.brand>div:last-child,.nav-label,.nav span,.side-foot{display:none}.nav{justify-content:center;padding:12px 3px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}}
+@media(max-width:560px){.side{width:58px}.main{padding:16px 11px}.top h1{font-size:19px}.admin .details{display:none}.welcome{padding:20px}.welcome h2{font-size:21px}.cards3{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:22px}.toolbar{align-items:stretch}.search{width:100%;min-width:0}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="side">
+ <div class="brand"><div class="logo">🎓</div><div><b>CỐ VẤN TỰ HỌC 360</b><small>ADMIN CONSOLE</small></div></div>
+ <div class="nav-label">QUẢN LÝ HỆ THỐNG</div>
+ <nav>
+  <button class="nav active" data-page="overview"><span class="ico">▦</span><span>Tổng quan</span></button>
+  <button class="nav" data-page="questions"><span class="ico">☷</span><span>Ngân hàng câu hỏi</span></button>
+  <button class="nav" data-page="materials"><span class="ico">▤</span><span>Học liệu</span></button>
+  <button class="nav" data-page="users"><span class="ico">♙</span><span>Người dùng</span></button>
+  <button class="nav" data-page="reports"><span class="ico">▥</span><span>Báo cáo & thống kê</span></button>
+ </nav>
+ <div class="nav-label" style="margin-top:17px">CẤU HÌNH</div>
+ <nav><button class="nav" data-page="settings"><span class="ico">⚙</span><span>Cài đặt hệ thống</span></button></nav>
+ <div class="side-foot">Cố vấn tự học 360<br>Phiên bản giao diện thử nghiệm</div>
+</aside>
+<main class="main">
+<header class="top"><div><div class="crumb">CỐ VẤN TỰ HỌC 360 / <span id="crumb">TỔNG QUAN</span></div><h1 id="heading">Bảng điều khiển</h1></div><div class="admin"><div class="avatar">AD</div><div class="details"><b>Quản trị viên</b><small>Quyền quản lý hệ thống</small></div></div></header>
+<section class="page active" id="page-overview">
+ <div class="welcome"><div class="tag">KHÔNG GIAN QUẢN TRỊ</div><h2>Chào mừng trở lại! 👋</h2><p>Theo dõi hoạt động nền tảng, quản lý nội dung học tập và xây dựng trải nghiệm học tập chất lượng cho người học.</p></div>
+ <div class="stats">
+  <div class="stat"><div class="stat-top">Tổng câu hỏi <span class="stat-icon">☷</span></div><strong>1.248</strong><div class="trend">↑ 8,4% so với tháng trước</div></div>
+  <div class="stat"><div class="stat-top">Học liệu <span class="stat-icon">📚</span></div><strong>326</strong><div class="muted">Tài liệu đang quản lý</div></div>
+  <div class="stat"><div class="stat-top">Người dùng <span class="stat-icon">♙</span></div><strong>2.860</strong><div class="trend">↑ 12,6% so với tháng trước</div></div>
+  <div class="stat"><div class="stat-top">Chờ duyệt <span class="stat-icon">◷</span></div><strong>18</strong><div class="muted">Nội dung cần xem xét</div></div>
+ </div>
+ <div class="grid">
+  <div class="card"><h3>📊 Phân bố câu hỏi theo môn học</h3>
+   <div class="bar-row"><span>Toán học</span><div class="bar"><span style="width:88%"></span></div><b>420</b></div>
+   <div class="bar-row"><span>Ngữ văn</span><div class="bar"><span style="width:63%"></span></div><b>300</b></div>
+   <div class="bar-row"><span>Tiếng Anh</span><div class="bar"><span style="width:76%"></span></div><b>365</b></div>
+   <div class="bar-row"><span>Vật lý</span><div class="bar"><span style="width:25%"></span></div><b>118</b></div>
+   <div class="bar-row"><span>Hóa học</span><div class="bar"><span style="width:10%"></span></div><b>45</b></div>
+   <p class="muted">Số liệu minh họa cho bố cục bảng điều khiển.</p>
+  </div>
+  <div class="card"><h3>🔔 Hoạt động gần đây</h3>
+   <div class="activity"><span class="dot"></span><div><b>Có câu hỏi mới chờ duyệt</b><p>Ngân hàng câu hỏi · 5 mục · Vừa xong</p></div></div>
+   <div class="activity"><span class="dot" style="background:#25a47b"></span><div><b>Học liệu được cập nhật</b><p>Toán học · Chương trình lớp 12</p></div></div>
+   <div class="activity"><span class="dot" style="background:#d69a37"></span><div><b>Yêu cầu nhập file hoàn tất</b><p>Tệp Word · 24 câu hỏi được nhận diện</p></div></div>
+   <div class="activity"><span class="dot" style="background:#9b77d8"></span><div><b>Báo cáo tuần đã sẵn sàng</b><p>Thống kê hoạt động người học</p></div></div>
+  </div>
+ </div>
+ <div class="section-head"><h3>Truy cập nhanh</h3><span class="muted">Các công việc thường dùng</span></div>
+ <div class="cards3">
+  <article class="feature"><div class="symbol">✍️</div><h3>Nhập câu hỏi thủ công</h3><p>Tạo câu hỏi mới và thiết lập đáp án, lời giải, mức độ.</p><button class="btn secondary" data-go="questions">Mở ngân hàng câu hỏi →</button></article>
+  <article class="feature"><div class="symbol">📤</div><h3>Nhập từ tệp</h3><p>Chuẩn bị quy trình tải lên và kiểm tra nội dung từ tài liệu.</p><button class="btn secondary" data-go="questions">Đi đến nhập câu hỏi →</button></article>
+  <article class="feature"><div class="symbol">✨</div><h3>AI tạo câu hỏi</h3><p>Định hướng tạo câu hỏi theo môn, bài học và độ khó.</p><button class="btn secondary" data-go="questions">Khám phá công cụ →</button></article>
+ </div>
+</section>
+<section class="page" id="page-questions">
+ <h2 style="margin:0 0 5px;font-size:20px">Ngân hàng câu hỏi</h2><p class="muted" style="margin:0 0 17px">Quản lý câu hỏi, nhập nội dung và kiểm duyệt trước khi xuất bản.</p>
+ <div class="notice">Đây là giao diện nền tảng ban đầu. Dữ liệu đang hiển thị là dữ liệu minh họa; chưa kết nối cơ sở dữ liệu.</div>
+ <div class="cards3">
+  <article class="feature"><div class="symbol">✍️</div><h3>Nhập thủ công</h3><p>Tạo câu hỏi, đáp án, giải thích và phân loại theo chương trình học.</p><button class="btn secondary" onclick="alert('Biểu mẫu nhập thủ công sẽ được triển khai ở bước tiếp theo.')">Thiết kế biểu mẫu</button></article>
+  <article class="feature"><div class="symbol">📁</div><h3>Tải tệp lên</h3><p>Chuẩn bị nhập câu hỏi từ Word, PDF hoặc Excel.</p><button class="btn secondary" onclick="alert('Quy trình tải và xem trước tệp sẽ được triển khai ở bước tiếp theo.')">Thiết kế nhập tệp</button></article>
+  <article class="feature"><div class="symbol">✨</div><h3>AI tạo câu hỏi</h3><p>Đề xuất câu hỏi theo môn học, chủ đề và mức độ nhận thức.</p><button class="btn secondary" onclick="alert('Công cụ AI sẽ được triển khai sau khi thống nhất quy trình và kết nối dịch vụ.')">Thiết kế AI</button></article>
+ </div>
+ <div class="section-head"><h3>Câu hỏi gần đây</h3><span class="muted">Dữ liệu mẫu</span></div>
+ <div class="table-wrap"><table><thead><tr><th>NỘI DUNG</th><th>MÔN HỌC</th><th>MỨC ĐỘ</th><th>TRẠNG THÁI</th></tr></thead><tbody>
+ <tr><td>Ứng dụng đạo hàm để khảo sát hàm số</td><td>Toán 12</td><td>Vận dụng</td><td><span class="status live">Đã xuất bản</span></td></tr>
+ <tr><td>Đọc hiểu văn bản nghị luận</td><td>Ngữ văn 12</td><td>Thông hiểu</td><td><span class="status">Chờ duyệt</span></td></tr>
+ <tr><td>Dao động điều hòa</td><td>Vật lý 12</td><td>Nhận biết</td><td><span class="status draft">Bản nháp</span></td></tr>
+ </tbody></table></div>
+</section>
+<section class="page" id="page-materials"><h2 style="margin:0 0 5px;font-size:20px">Quản lý học liệu</h2><p class="muted">Quản lý tài liệu, bài học, chủ đề và nội dung tham khảo.</p><div class="empty-state card">📚<b>Khu vực quản lý học liệu</b>Chức năng danh mục, tải tài liệu và phân loại sẽ được xây dựng ở bước tiếp theo.</div></section>
+<section class="page" id="page-users"><h2 style="margin:0 0 5px;font-size:20px">Quản lý người dùng</h2><p class="muted">Theo dõi tài khoản và vai trò trong hệ thống.</p><div class="empty-state card">♙<b>Khu vực quản lý người dùng</b>Chức năng tài khoản, phân quyền và trạng thái hoạt động sẽ được triển khai sau khi có hệ thống đăng nhập.</div></section>
+<section class="page" id="page-reports"><h2 style="margin:0 0 5px;font-size:20px">Báo cáo & thống kê</h2><p class="muted">Theo dõi chất lượng nội dung và hoạt động học tập.</p><div class="empty-state card">▥<b>Khu vực báo cáo</b>Biểu đồ và số liệu thật sẽ được kết nối sau khi có cơ sở dữ liệu.</div></section>
+<section class="page" id="page-settings"><h2 style="margin:0 0 5px;font-size:20px">Cài đặt hệ thống</h2><p class="muted">Thiết lập cấu hình và thông tin nền tảng.</p><div class="empty-state card">⚙<b>Khu vực cài đặt</b>Các thiết lập hệ thống sẽ được bổ sung theo từng giai đoạn.</div></section>
+<footer class="muted" style="text-align:center;padding:28px 0 10px">CỐ VẤN TỰ HỌC 360 · KHU VỰC QUẢN TRỊ</footer>
+</main></div>
+<script>
+const titles={overview:['TỔNG QUAN','Bảng điều khiển'],questions:['NGÂN HÀNG CÂU HỎI','Ngân hàng câu hỏi'],materials:['HỌC LIỆU','Quản lý học liệu'],users:['NGƯỜI DÙNG','Quản lý người dùng'],reports:['BÁO CÁO','Báo cáo & thống kê'],settings:['CÀI ĐẶT','Cài đặt hệ thống']};
+function go(page){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));document.getElementById('crumb').textContent=titles[page][0];document.getElementById('heading').textContent=titles[page][1];window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+</script>
+</body>
+</html>
